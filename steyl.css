@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+header{
+    margin-top: 20px;
+}
+.h1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    padding: 22px;
+}
+
+.inpit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    margin: 0 auto;
+    height: 50px;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 20px 20px 20px rgb(202, 252, 3);
+    
+}
+
+.numer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.jju {
+    border-top: 2px dashed #999;
+    width: 100%;
+}
+
+.rasmlar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.namma{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 20px;
+}
